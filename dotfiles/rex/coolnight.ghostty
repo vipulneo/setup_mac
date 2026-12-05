@@ -1,0 +1,26 @@
+# Coolnight theme (same palette as .wezterm.lua), Ghostty theme format.
+# Import in Rex: Settings > Theme > Import, then pick this file.
+
+background = #011423
+foreground = #CBE0F0
+cursor-color = #47FF9C
+cursor-text = #011423
+selection-background = #033259
+selection-foreground = #CBE0F0
+
+palette = 0=#214969
+palette = 1=#E52E2E
+palette = 2=#44FFB1
+palette = 3=#FFE073
+palette = 4=#0FC5ED
+palette = 5=#A277FF
+palette = 6=#24EAF7
+palette = 7=#CBE0F0
+palette = 8=#4B6D8C
+palette = 9=#FF5C5C
+palette = 10=#7DFFC8
+palette = 11=#FFEBA0
+palette = 12=#5CD8F5
+palette = 13=#C3A6FF
+palette = 14=#7AF3FA
+palette = 15=#FFFFFF

@@ -36,6 +36,10 @@ link_file "$DOTFILES_DIR/.gitignore_global" "$HOME/.gitignore_global"
 link_file "$DOTFILES_DIR/.wezterm.lua" "$HOME/.wezterm.lua"
 link_file "$DOTFILES_DIR/.tmux.conf" "$HOME/.tmux.conf"
 
+# Rex terminal: key bindings only. Theme is imported in-app from rex/coolnight.ghostty
+mkdir -p "$HOME/.config/rex"
+link_file "$DOTFILES_DIR/rex/init.lua" "$HOME/.config/rex/init.lua"
+
 # Install tmux plugin manager if not already installed
 if [ ! -d "$HOME/.tmux/plugins/tpm" ]; then
     echo "Installing tmux plugin manager..."
